@@ -1,0 +1,109 @@
+.h1{
+    background-color: rgb(233, 70, 11);
+    color: rgb(255, 255, 254);
+    font-size: 1rem;
+    position: sticky;
+    top: 0px;
+    text-align: center;
+    padding: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+body{
+    background-color: blanchedalmond;
+}
+.box{
+    border-width: 6rem;
+    border-color: rgb(84, 168, 84);
+    background-color: white;
+    width: 25rem;
+    height: 6rem;
+    border-radius: 2%;
+    border: solid;
+    margin: 7rem;
+    padding: 1rem;
+    border-radius: 7px;
+    transition: 0.3s ease;
+
+}
+.icon{
+    width: 30px;
+    height: 25px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: rgb(100, 100, 241);
+    color: white;
+
+}
+.tittle{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.head{
+    font-weight: 700;
+    text-align: center;
+    color: black;
+    font-size: 3rem;
+    font-style: bold;
+}
+
+.box1{
+    border-width: 6rem;
+    position: relative;
+    top: 0px;
+    border-color: rgb(84, 168, 84);
+    background-color: white;
+    width: 13rem;
+    height: 6rem;
+    border-radius: 2%;
+    border: solid;
+    margin: 3rem;
+    padding: 1rem;
+    z-index: 2;
+     position: absolute;
+    left: 120px;
+    top: 200px;
+    border-radius: 7px;
+
+    
+}
+.box2{
+    border-width: 6rem;
+    border-color: rgb(84, 168, 84);
+    background-color: white;
+    width: 25rem;
+    height: 6rem;
+    border-radius: 2%;
+    border: solid;
+    padding: 1rem;
+    margin: 3rem;
+    border-radius: 7px;
+    
+}
+.div{
+    background-color: rgb(87, 87, 235);
+    border-radius: 5px;
+    font-weight: bold;
+    
+}
+.box:hover{
+    border-color: transparent;
+    background-color: blanchedalmond;
+    color:  blanchedalmond;
+   
+}
+.icon:hover{
+    border-color: transparent;
+    background-color: blanchedalmond;
+    color:  blanchedalmond;
+   
+}
+.tittle:hover{
+    border-color: transparent;
+    background-color: blanchedalmond;
+    color:  blanchedalmond;
+   
+}
+
